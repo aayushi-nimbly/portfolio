@@ -25,6 +25,7 @@ tags: [Python, FastAPI]
 github: https://github.com/you/repo   # optional
 demo: https://...                     # optional
 date: 2026-11                         # shown as "November 2026"; newest first
+pinned: true                          # optional; shown above all unpinned projects
 ---
 
 ## What it does

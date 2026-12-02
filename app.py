@@ -65,8 +65,8 @@ def read_project(path):
 
 def load_projects():
     projects = [read_project(path) for path in PROJECTS_DIR.glob("*.md")]
-    # Newest first.
-    projects.sort(key=lambda p: p["date"], reverse=True)
+    # Pinned projects first, then newest first.
+    projects.sort(key=lambda p: (bool(p.get("pinned")), p["date"]), reverse=True)
     return projects
 
 
